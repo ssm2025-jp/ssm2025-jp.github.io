@@ -1,0 +1,26 @@
+[
+  {
+    "listing": "/en/index.html",
+    "items": []
+  },
+  {
+    "listing": "/en/discussion_papers.html",
+    "items": []
+  },
+  {
+    "listing": "/discussion_papers.html",
+    "items": []
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/events.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/events.html"
+    ]
+  }
+]
